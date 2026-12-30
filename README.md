@@ -50,7 +50,7 @@ pom.xml     aggregator: builds every service
 
 ## Setup
 
-Requires Java 17, Maven, Node 18+ and MySQL 8 on `localhost:3306` (user `root`, empty password; change it in each service's `application.properties`).
+Requires JDK 17 (not newer: the Lombok version in Spring Boot 2.7 fails on JDK 21), Maven, Node 18+ and MySQL 8 on `localhost:3306` (user `root`, empty password; change it in each service's `application.properties`).
 
 1. Create the databases: `User`, `UserService`, `UserFeeder`, `Editorial`, `Top_News`, `Sports_News`, `Business_News`, `Search_News`.
 2. Set the secrets. Never commit them.

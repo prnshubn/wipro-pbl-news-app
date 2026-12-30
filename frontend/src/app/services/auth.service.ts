@@ -2,7 +2,7 @@ import { HttpClient, HttpHeaders } from '@angular/common/http';
 import { Injectable } from '@angular/core';
 import { MatSnackBar } from '@angular/material/snack-bar';
 import { map, Observable } from 'rxjs';
-import { User } from '../model/User';
+import { User } from '../model/user';
 import { RouterService } from './router.service';
 
 @Injectable({

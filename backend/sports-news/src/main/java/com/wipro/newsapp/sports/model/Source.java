@@ -1,16 +1,16 @@
-package com.wipro.newsapp.userservice.model;
+package com.wipro.newsapp.sports.model;
 
-public class source {
+public class Source {
 
     private String id;
     private String name;
 
-    public source() {
+    public Source() {
         super();
         // TODO Auto-generated constructor stub
     }
 
-    public source(String id, String name) {
+    public Source(String id, String name) {
         super();
         this.id = id;
         this.name = name;

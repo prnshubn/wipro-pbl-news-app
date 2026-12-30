@@ -14,7 +14,7 @@ public class SportsNews {
 
     @Autowired
     @Embedded
-    private source Source;
+    private Source Source;
 
     private String author;
 
@@ -58,11 +58,11 @@ public class SportsNews {
         this.newsType = newsType;
     }
 
-    public source getSource() {
+    public Source getSource() {
         return Source;
     }
 
-    public void setSource(source Source) {
+    public void setSource(Source Source) {
         this.Source = Source;
     }
 
