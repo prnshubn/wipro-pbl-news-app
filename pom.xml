@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Aggregator only: builds every service with one command. Each service keeps its own parent. -->
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <groupId>com.wipro.newsapp</groupId>
+    <artifactId>newsapp</artifactId>
+    <version>1.0.0</version>
+    <packaging>pom</packaging>
+    <name>newsapp</name>
+
+    <modules>
+        <module>backend/eureka-server</module>
+        <module>backend/api-gateway</module>
+        <module>backend/user-authentication</module>
+        <module>backend/user-service</module>
+        <module>backend/user-feeder</module>
+        <module>backend/admin-service</module>
+        <module>backend/editor-voice</module>
+        <module>backend/newsapp-service</module>
+        <module>backend/top-news</module>
+        <module>backend/business-news</module>
+        <module>backend/sports-news</module>
+        <module>backend/search-news</module>
+    </modules>
+</project>
